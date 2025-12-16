@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เกี่ยวกับเรา</title>
+    <style>
+       body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        background-color: orange;
+        color: whitesmoke;
+        line-height: 1.6;
+       }
+       header {
+        border-color: rgb(255, 159, 128);
+        padding: 15xp;
+        box-shadow: 0 2px 4px rgba (rgb(52, 255, 211), rgb(93, 238, 93), rgb(123, 123, 243), alpha);
+        text-align: center;
+       }
+       header h1 {
+        color:white;
+        font-size: 1.5em;
+        margin: 0;
+       }
+       nav ul{
+        list-style: none;
+        padding: 0;
+        margin: 10px 0 0 0;
+        display: flex;
+        justify-content: center;
+       }
+       nav ul li a {
+        color: antiquewhite;
+        text-decoration: none;
+        padding: 10px 20px;
+        display: block;
+        transition: color 0.3s;
+        font-weight: bold;
+       }
+       nav ul a:hover {
+        color: rgb(29, 255, 225);
+       }
+       main {
+        padding: 40px 20px;
+        max-width: 900px;
+        margin: 30px auto;
+        background-color: aquamarine;
+        border-radius: 8px;
+        box-shadow: aquamarine;
+        text-align: center;
+       }
+       h2 {
+        color: rgb(51, 255, 187);
+        text-align: white;
+        border: none;
+        border-bottom: 2px skyblue;
+        padding-bottom: 10px;
+       }
+       button {
+        background-color: rgb(164, 243, 243);
+        color: rgb(0, 255, 170);
+        border: none;
+        padding: 10px 25px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: lem;
+       }
+       button:hover {
+        background-color: rgb(47, 47, 250);
+       }
+       footer {
+        background-color: chartreuse;
+        color: darkgreen;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+       }
+    </style>
+</head><style>
+       body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        background-color: orange;
+        color: whitesmoke;
+        line-height: 1.6;
+       }
+       header {
+        border-color: rgb(255, 159, 128);
+        padding: 15xp;
+        box-shadow: 0 2px 4px rgba (rgb(52, 255, 211), rgb(93, 238, 93), rgb(123, 123, 243), alpha);
+        text-align: center;
+       }
+       header h1 {
+        color:white;
+        font-size: 1.5em;
+        margin: 0;
+       }
+       nav ul{
+        list-style: none;
+        padding: 0;
+        margin: 10px 0 0 0;
+        display: flex;
+        justify-content: center;
+       }
+       nav ul li a {
+        color: antiquewhite;
+        text-decoration: none;
+        padding: 10px 20px;
+        display: block;
+        transition: color 0.3s;
+        font-weight: bold;
+       }
+       nav ul a:hover {
+        color: rgb(29, 255, 225);
+       }
+       main {
+        padding: 40px 20px;
+        max-width: 900px;
+        margin: 30px auto;
+        background-color: aquamarine;
+        border-radius: 8px;
+        box-shadow: aquamarine;
+        text-align: center;
+       }
+       h2 {
+        color: rgb(51, 255, 187);
+        text-align: white;
+        border: none;
+        border-bottom: 2px skyblue;
+        padding-bottom: 10px;
+       }
+       button {
+        background-color: rgb(164, 243, 243);
+        color: rgb(0, 255, 170);
+        border: none;
+        padding: 10px 25px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: lem;
+       }
+       button:hover {
+        background-color: rgb(47, 47, 250);
+       }
+       footer {
+        background-color: chartreuse;
+        color: darkgreen;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+       }
+    </style>
+    <header>
+        <h1> MeowTECH</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">หน้าหลัก</a></li>
+                <li><a href="product.html">สินค้า</a></li>
+                <li><a href="about.html">เกี่ยวกับเรา</a></li>
+                <li><a href="contact.html">ติดต่อ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>ติดต่อเรา</h2>
+        <form id="contact-form">
+            <label for="name">ชื่อ :</label>
+            <lnput type="email" id="cmail"reserved>
+
+            <label for="email">อีเมล :</label>
+            <lnput type="email" id="cmail"reserved>
+
+            <label for="=message">ข้อความ :</label>
+            <textarea id="message" rows="4" required></textarea>
+
+            <button type="submit">ส่งข้อความ</button>
+            <p id="status"></p>
+        </form>
+    </main>
+
+    <fieldset>
+        <p>&copy; 2025 MeowTECH. All right reserved. Design by Kritsna Wanyao</p>
+    </fieldset>
+    <script>
+        document.getElementById('contact-form').addElementListener('submit',function(event) {
+            event.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const status = document.getElementById('status');
+            if (name ===""|| email === "") {
+                status.textContent = 'โปรดกรอก ชื่อ และ อีเมล ให้ครบ';
+                status.style.color = 'red';
+            } else {
+                status.textContent = 'ขอบคุณที่ติดต่อเรา';
+                status.style.color = 'green';
+                document.getElementById('contact-form').reset();
+            }
+        })
+    </script>
+
+</body>
+</html>
